@@ -151,7 +151,7 @@ public class CarteSpringApplication {
 
             }
             else{
-                System.out.println("Cartea nu exista");
+                System.out.println("Cartea nu exista ceva");
             }
 
 
